@@ -2,7 +2,7 @@
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
 
-{ config, pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 
 {
   imports =
@@ -101,7 +101,10 @@
     
      vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
   #   wget
-     
+     # antigravity
+     # antigravity-fhs
+     claude-code
+     inputs.llm-agents.packages.${pkgs.system}.antigravity-cli
   ];
   programs.nix-ld.enable=true;
 
