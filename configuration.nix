@@ -104,6 +104,7 @@
      # antigravity
      # antigravity-fhs
      claude-code
+     github-copilot-cli
      inputs.llm-agents.packages.${pkgs.system}.antigravity-cli
   ];
   programs.nix-ld.enable=true;
